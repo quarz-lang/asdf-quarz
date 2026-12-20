@@ -11,7 +11,7 @@ Linux x86-64 only, for now. Building a version takes a few minutes.
 - Rust, stable (1.96 or later), through [rustup](https://rustup.rs)
 - git
 - a C toolchain (`cc`: gcc or clang), which Rust and `quarz build` link with
-- clang 14 or later (`clang` or `clang-14`...), for `quarz build`; `quarz run` works without it
+- clang 15 or later (`clang` or `clang-15`...), for `quarz build`; `quarz run` works without it
 
 ## With mise
 
