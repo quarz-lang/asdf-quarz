@@ -11,14 +11,9 @@ Linux x86-64 only, for now. Building a version takes a few minutes.
 - Rust, stable (1.96 or later), through [rustup](https://rustup.rs)
 - git
 - a C toolchain (`cc`: gcc or clang), which Rust and `quarz build` link with
-- clang 14 or later (`clang` or `clang-14`...), for `quarz build`; `quarz run` works without it
+- clang 15 or later (`clang` or `clang-15`...), for `quarz build`; `quarz run` works without it
 
 ## With mise
-
-No version has been released yet: the first will be 0.1.0. Until then,
-use `ref:main`, the development version, in place of `0.1.0` below
-(`mise use -g quarz@ref:main`), and `mise ls-remote quarz` lists
-nothing.
 
 ```sh
 mise plugin add quarz https://github.com/quarz-lang/asdf-quarz
@@ -35,10 +30,6 @@ branch, a tag or a commit: `ref:main` builds whatever main has now, and
 builds it anew.
 
 ## With asdf
-
-No version has been released yet (see above): until then, use
-`ref:main` in place of `0.1.0` below (`asdf install quarz ref:main`,
-`asdf set -u quarz ref:main`).
 
 ```sh
 asdf plugin add quarz https://github.com/quarz-lang/asdf-quarz

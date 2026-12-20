@@ -13,16 +13,16 @@ command -v cargo >/dev/null 2>&1 ||
   fail "cargo not found: install Rust (stable, 1.96 or later) with rustup, https://rustup.rs"
 command -v cc >/dev/null 2>&1 ||
   fail "cc not found: Rust and \`quarz build\` need a C toolchain (gcc or clang) to link"
-# What quarz's `find_clang` looks for: $QUARZ_CLANG, clang, clang-14...
+# What quarz's `find_clang` looks for: $QUARZ_CLANG, clang, clang-22 down to clang-15
 clang_found=
-for c in "${QUARZ_CLANG:-clang}" clang clang-14 clang-15 clang-16 clang-17 clang-18 clang-19 clang-20 clang-21 clang-22; do
+for c in "${QUARZ_CLANG:-clang}" clang clang-15 clang-16 clang-17 clang-18 clang-19 clang-20 clang-21 clang-22; do
   if command -v "$c" >/dev/null 2>&1; then
     clang_found=1
     break
   fi
 done
 [ -n "$clang_found" ] ||
-  echo "asdf-quarz: warning: clang not found: \`quarz run\` works, \`quarz build\` needs clang 14 or later" >&2
+  echo "asdf-quarz: warning: clang not found: \`quarz run\` works, \`quarz build\` needs clang 15 or later" >&2
 
 # The build stays in the download directory, which the version manager
 # removes.
